@@ -1,0 +1,40 @@
+{
+	"id": "11385a1a-363b-4016-9fa4-cdf689b2d34c",
+	"name": "FinanceManager Local",
+	"values": [
+		{
+			"key": "base_url",
+			"value": "https://745fb358-f7e5-44d5-b3ba-ba02e84cf6a0.mock.pstmn.io",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "auth_token",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "user_id",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "transaction_id",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "created_transaction_id",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"color": null,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-12-08T09:00:44.227Z",
+	"_postman_exported_using": "Postman/12.40.1"
+}
